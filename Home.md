@@ -33,7 +33,7 @@
 
   _**C:/Program Files/CAST/ImagingSystem/logs/audit-trail.log**_
 ![image](https://user-images.githubusercontent.com/104379146/165305636-7fa1940f-1ac5-4817-84c1-b6950171cda0.png)
-* 	Take a copy of this log and place it at the AuditLog folder provided in tool
+* 	Take a copy of this log and place it at the AuditLog folder provided in ImgUserLogReader
 
 ***
 
@@ -43,7 +43,7 @@
 * This will update the backend postgres tables with the info from the log.
   
   <img width="600" height="400" alt="image" src="https://user-images.githubusercontent.com/104379146/165308455-32e067e8-2e2f-446a-8c12-56f80b82128e.png">
-* Also generate raw data in csv format in a ‘Results’ folder of the tool
+* Also generate raw data in csv format in a ‘Results’ folder of the ImgUserLogReader 
 
   <img width="720" height="90" alt="image" src="https://user-images.githubusercontent.com/104379146/165314896-51e592d6-0879-460e-8d04-add44dc0e4d4.png">
 * 	The generated csv files can be used to display as graphical presentation in the frontend using column entities or tools like splunk.
