@@ -15,7 +15,7 @@
         which stores all the log data in table format.                         
         _Note this is a one-time activity_
 * 	If the schema needs to be moved in future, both schema and tables needs to be recreated in the target server
-* .Net framework 4.0 and above with IIS web server is compatible to run the tool
+* .Net framework 4.7.2 and above with IIS web server is compatible to run the tool
 
 
 ***
